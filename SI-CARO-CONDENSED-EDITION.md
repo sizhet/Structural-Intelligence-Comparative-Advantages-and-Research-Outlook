@@ -13,7 +13,7 @@ Three mutually reinforcing research axes organize the program: **Structural Comp
 
 ![Fig-001 — SI comparative advantages overview](figures/Fig-001-Structural-Intelligence-Comparative-Advantages-Overview.png)
 
-*Figure 001. Conceptual overview; not evidence of system-wide superiority. All eight figures referenced in this edition are planned repository assets.*
+*Figure 001. Conceptual overview; not evidence of system-wide superiority.*
 
 The central hypothesis is that these mechanisms can reinforce one another across tasks and generations. This possibility must be distinguished from the mere coexistence of many mechanisms. SI-CARO therefore combines a research compass with explicit comparative baselines, falsifiable hypotheses, residuals and a staged MVP roadmap. The [Full Edition](SI-CARO-FULL-EDITION.md) develops the arguments in depth; the thirty chapter papers retain their specialized research contexts.
 

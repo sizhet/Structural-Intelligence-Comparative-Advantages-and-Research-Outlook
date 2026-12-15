@@ -194,9 +194,9 @@ The following table reflects references found in the current Markdown files. Pro
 
 | One-Page Research Map | Independent vector layout; conceptually aligned with Fig-001 |
 
-| AUTHORS-REFLECTION.md (planned) | Fig-018 |
+| AUTHORS-REFLECTION.md | Fig-018 |
 
-| ResearchGate Overview PDF (planned) | Fig-001, 003, 011, 012, 015, 017, 018 |
+| ResearchGate Overview PDF | Fig-001, 003, 011, 012, 015, 017, 018 |
 
 ## 4. Placement conventions
 

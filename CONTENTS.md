@@ -4,7 +4,7 @@
 
 *From Structural Computing to Growing, Collective, and Evolutionary Intelligence*
 
-Version: v0.1.0 | Repository navigation and planned release inventory
+Version: v0.1.0 | Repository navigation andrelease inventory
 
 This index records the intended repository structure. Links identify assets, not empirical endorsement. Entries marked **planned** are reserved release paths not yet present under their canonical names in the working inventory. See [START-HERE](START-HERE.md) for purpose-oriented reading paths.
 
@@ -172,69 +172,69 @@ Reconstructed research discussions, not verbatim transcripts.
 
 Canonical figure filenames below are the intended repository paths. Generated images must be placed under these names. Figures are conceptual illustrations, not measured performance evidence. In particular, maturity labels and comparative curves require review against the claim-level E0–E5 framework before release.
 
-- [figures/Fig-001-Structural-Intelligence-Comparative-Advantages-Overview.png](figures/Fig-001-Structural-Intelligence-Comparative-Advantages-Overview.png) **(planned)**
+- [figures/Fig-001-Structural-Intelligence-Comparative-Advantages-Overview.png](figures/Fig-001-Structural-Intelligence-Comparative-Advantages-Overview.png) 
 
-- [figures/Fig-002-Expanding-the-Benchmarks-of-Digital-Computing.png](figures/Fig-002-Expanding-the-Benchmarks-of-Digital-Computing.png) **(planned)**
+- [figures/Fig-002-Expanding-the-Benchmarks-of-Digital-Computing.png](figures/Fig-002-Expanding-the-Benchmarks-of-Digital-Computing.png) 
 
-- [figures/Fig-003-CCC-UTN-and-Method-Learning-Foundations.png](figures/Fig-003-CCC-UTN-and-Method-Learning-Foundations.png) **(planned)**
+- [figures/Fig-003-CCC-UTN-and-Method-Learning-Foundations.png](figures/Fig-003-CCC-UTN-and-Method-Learning-Foundations.png) 
 
-- [figures/Fig-004-Three-Research-Axes-of-Structural-Intelligence.png](figures/Fig-004-Three-Research-Axes-of-Structural-Intelligence.png) **(planned)**
+- [figures/Fig-004-Three-Research-Axes-of-Structural-Intelligence.png](figures/Fig-004-Three-Research-Axes-of-Structural-Intelligence.png) 
 
-- [figures/Fig-005-Multi-Channel-and-Multi-Granularity-Localization.png](figures/Fig-005-Multi-Channel-and-Multi-Granularity-Localization.png) **(planned)**
+- [figures/Fig-005-Multi-Channel-and-Multi-Granularity-Localization.png](figures/Fig-005-Multi-Channel-and-Multi-Granularity-Localization.png) 
 
-- [figures/Fig-006-Per-Node-Per-Link-and-Per-Graph-Intelligence.png](figures/Fig-006-Per-Node-Per-Link-and-Per-Graph-Intelligence.png) **(planned)**
+- [figures/Fig-006-Per-Node-Per-Link-and-Per-Graph-Intelligence.png](figures/Fig-006-Per-Node-Per-Link-and-Per-Graph-Intelligence.png) 
 
-- [figures/Fig-007-LLM-SI-Co-Development-and-Bidirectional-Distillation.png](figures/Fig-007-LLM-SI-Co-Development-and-Bidirectional-Distillation.png) **(planned)**
+- [figures/Fig-007-LLM-SI-Co-Development-and-Bidirectional-Distillation.png](figures/Fig-007-LLM-SI-Co-Development-and-Bidirectional-Distillation.png) 
 
-- [figures/Fig-008-From-Intelligence-Primitives-to-Method-Learning.png](figures/Fig-008-From-Intelligence-Primitives-to-Method-Learning.png) **(planned)**
+- [figures/Fig-008-From-Intelligence-Primitives-to-Method-Learning.png](figures/Fig-008-From-Intelligence-Primitives-to-Method-Learning.png) 
 
-- [figures/Fig-009-Multi-Perspective-Control-and-Scoring-Intelligence.png](figures/Fig-009-Multi-Perspective-Control-and-Scoring-Intelligence.png) **(planned)**
+- [figures/Fig-009-Multi-Perspective-Control-and-Scoring-Intelligence.png](figures/Fig-009-Multi-Perspective-Control-and-Scoring-Intelligence.png) 
 
-- [figures/Fig-010-Residual-Inheritance-and-Intelligence-Proliferation.png](figures/Fig-010-Residual-Inheritance-and-Intelligence-Proliferation.png) **(planned)**
+- [figures/Fig-010-Residual-Inheritance-and-Intelligence-Proliferation.png](figures/Fig-010-Residual-Inheritance-and-Intelligence-Proliferation.png) 
 
-- [figures/Fig-011-Decoupled-Production-and-Progressive-Qualification.png](figures/Fig-011-Decoupled-Production-and-Progressive-Qualification.png) **(planned)**
+- [figures/Fig-011-Decoupled-Production-and-Progressive-Qualification.png](figures/Fig-011-Decoupled-Production-and-Progressive-Qualification.png) 
 
-- [figures/Fig-012-Collective-Learning-and-Co-Evolutionary-Familiarity.png](figures/Fig-012-Collective-Learning-and-Co-Evolutionary-Familiarity.png) **(planned)**
+- [figures/Fig-012-Collective-Learning-and-Co-Evolutionary-Familiarity.png](figures/Fig-012-Collective-Learning-and-Co-Evolutionary-Familiarity.png) 
 
-- [figures/Fig-013-Growing-Interfaces-and-Functional-Recovery.png](figures/Fig-013-Growing-Interfaces-and-Functional-Recovery.png) **(planned)**
+- [figures/Fig-013-Growing-Interfaces-and-Functional-Recovery.png](figures/Fig-013-Growing-Interfaces-and-Functional-Recovery.png) 
 
-- [figures/Fig-014-Transformer-as-a-Generalized-Intelligence-Link.png](figures/Fig-014-Transformer-as-a-Generalized-Intelligence-Link.png) **(planned)**
+- [figures/Fig-014-Transformer-as-a-Generalized-Intelligence-Link.png](figures/Fig-014-Transformer-as-a-Generalized-Intelligence-Link.png) 
 
-- [figures/Fig-015-Structural-Intelligence-Mutual-Reinforcement-Loop.png](figures/Fig-015-Structural-Intelligence-Mutual-Reinforcement-Loop.png) **(planned)**
+- [figures/Fig-015-Structural-Intelligence-Mutual-Reinforcement-Loop.png](figures/Fig-015-Structural-Intelligence-Mutual-Reinforcement-Loop.png) 
 
-- [figures/Fig-016-From-Intelligence-Execution-to-Evolutionary-Production.png](figures/Fig-016-From-Intelligence-Execution-to-Evolutionary-Production.png) **(planned)**
+- [figures/Fig-016-From-Intelligence-Execution-to-Evolutionary-Production.png](figures/Fig-016-From-Intelligence-Execution-to-Evolutionary-Production.png) 
 
-- [figures/Fig-017-Research-Maturity-and-Comparative-Validation-Roadmap.png](figures/Fig-017-Research-Maturity-and-Comparative-Validation-Roadmap.png) **(planned)**
+- [figures/Fig-017-Research-Maturity-and-Comparative-Validation-Roadmap.png](figures/Fig-017-Research-Maturity-and-Comparative-Validation-Roadmap.png) 
 
-- [figures/Fig-018-SI-for-SI-Research-and-Open-Collective-Learning.png](figures/Fig-018-SI-for-SI-Research-and-Open-Collective-Learning.png) **(planned)**
+- [figures/Fig-018-SI-for-SI-Research-and-Open-Collective-Learning.png](figures/Fig-018-SI-for-SI-Research-and-Open-Collective-Learning.png) 
 
 ## 8. Root documentation and release metadata
 
 Reserved paths for terminology, figure placement, reflection, future research, citation and distribution.
 
-- [GLOSSARY.md](GLOSSARY.md) **(planned)**
+- [GLOSSARY.md](GLOSSARY.md) 
 
-- [FIGURE-INDEX.md](FIGURE-INDEX.md) **(planned)**
+- [FIGURE-INDEX.md](FIGURE-INDEX.md) 
 
-- [AUTHORS-REFLECTION.md](AUTHORS-REFLECTION.md) **(planned)**
+- [AUTHORS-REFLECTION.md](AUTHORS-REFLECTION.md) 
 
-- [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) **(planned)**
+- [FUTURE-DIRECTIONS.md](FUTURE-DIRECTIONS.md) 
 
-- [RELAY-INVITATION.md](RELAY-INVITATION.md) **(planned)**
+- [RELAY-INVITATION.md](RELAY-INVITATION.md) 
 
-- [CHANGELOG.md](CHANGELOG.md) **(planned)**
+- [CHANGELOG.md](CHANGELOG.md) 
 
-- [CITATION.cff](CITATION.cff) **(planned)**
+- [CITATION.cff](CITATION.cff) 
 
-- [LICENSE](LICENSE) **(planned)**
+- [LICENSE](LICENSE) 
 
-- [zenodo.json](.zenodo.json) **(planned)**
+- [zenodo.json](.zenodo.json) 
 
-- [GitHub-Release-Notes-v0.1.0.md](GitHub-Release-Notes-v0.1.0.md) **(planned)**
+- [GitHub-Release-Notes-v0.1.0.md](GitHub-Release-Notes-v0.1.0.md) 
 
-- [ResearchGate-Description.txt](ResearchGate-Description.txt) **(planned)**
+- [ResearchGate-Description.txt](ResearchGate-Description.txt) 
 
-- [SI-CARO-v0.1.0-ResearchGate-Overview.pdf](SI-CARO-v0.1.0-ResearchGate-Overview.pdf) **(planned)**
+- [SI-CARO-v0.1.0-ResearchGate-Overview.pdf](SI-CARO-v0.1.0-ResearchGate-Overview.pdf) 
 
 The downloadable `zenodo.json` is intentionally non-hidden; rename it to `.zenodo.json` in the release repository when required by the integration. No DOI or license is inferred by this index.
 
@@ -242,9 +242,9 @@ The downloadable `zenodo.json` is intentionally non-hidden; rename it to `.zenod
 
 Independent implementation, comparative qualification, conditional inheritance and open co-evolution.
 
-- [implementation/README.md](implementation/README.md) **(planned)**
+- [implementation/README.md](implementation/README.md) 
 
-- [relay/README.md](relay/README.md) **(planned)**
+- [relay/README.md](relay/README.md) 
 
 ## 10. Cross-cutting research navigation
 

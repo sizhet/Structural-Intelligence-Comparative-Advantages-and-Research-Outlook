@@ -9,7 +9,7 @@
 
 A collection of individually useful intelligence assets does not automatically constitute a useful intelligence ecology. The research question is whether their organization, interfaces, complementary capabilities and shared evolutionary experience produce additional qualified value. This registry makes the relationships themselves explicit research objects. It supports localization of candidate combinations, conditional inheritance, experiment design and negative-result retention. It is a sparse, directed, extensible matrix, not a numerical correlation matrix or a verified dependency graph.
 
-The principal conceptual anchors are [SI-CARO-020](../papers/SI-CARO-020-Systemic-Mutual-Reinforcement.md), [SI-CARO-021](../papers/SI-CARO-021-Complementarity-and-Co-Evolutionary-Capital.md) and [SI-CARO-022](../papers/SI-CARO-022-Decoupled-Responsibilities-and-Co-Evolution.md). The proposed loop is illustrated in [Fig-015](../figures/Fig-015-Structural-Intelligence-Mutual-Reinforcement-Loop.png); the figure is a planned repository asset, not experimental evidence.
+The principal conceptual anchors are [SI-CARO-020](../papers/SI-CARO-020-Systemic-Mutual-Reinforcement.md), [SI-CARO-021](../papers/SI-CARO-021-Complementarity-and-Co-Evolutionary-Capital.md) and [SI-CARO-022](../papers/SI-CARO-022-Decoupled-Responsibilities-and-Co-Evolution.md). The proposed loop is illustrated in [Fig-015](../figures/Fig-015-Structural-Intelligence-Mutual-Reinforcement-Loop.png).
 
 ## 2. Relation semantics and identity
 

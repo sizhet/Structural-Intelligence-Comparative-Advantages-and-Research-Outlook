@@ -211,4 +211,4 @@ The appropriate next step is comparative engineering: small reproducible loops, 
 - [SI-CARO-028 — Hypotheses, Baselines and MVP Roadmap](SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md)
 - [SI-CARO-030 — SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: This chapter is a strategic synthesis for v0.1.0. Transition identifiers, hypotheses, experimental groups and evaluation measures are proposed research instruments. Figure paths and forward chapter links follow the planned repository layout and require release-time verification. DOI identifiers and publication status have not been independently verified.*
+*Editorial note: This chapter is a strategic synthesis for v0.1.0. Transition identifiers, hypotheses, experimental groups and evaluation measures are proposed research instruments. DOI identifiers and publication status have not been independently verified.*

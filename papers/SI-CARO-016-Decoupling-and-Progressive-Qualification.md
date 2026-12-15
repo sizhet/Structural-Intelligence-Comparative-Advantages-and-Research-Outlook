@@ -232,4 +232,4 @@ The higher-order research opportunity is to learn how intelligence is produced a
 - [SI-CARO-028 — Hypotheses, Baselines and MVP Roadmap](SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md)
 - [Fig-017 — Research Maturity and Comparative Validation Roadmap](../figures/Fig-017-Research-Maturity-and-Comparative-Validation-Roadmap.png)
 
-**Editorial note:** The staged funnel, asset contract, hypotheses and MVP are proposed research designs. Figure and forward chapter references follow the planned repository structure and require release-time link checks. No empirical validation, formal DOI identifier or unverified publication status is asserted.
+**Editorial note:** The staged funnel, asset contract, hypotheses and MVP are proposed research designs. No empirical validation, formal DOI identifier or unverified publication status is asserted.

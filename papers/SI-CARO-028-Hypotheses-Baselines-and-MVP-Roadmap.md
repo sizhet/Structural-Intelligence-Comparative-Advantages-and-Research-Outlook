@@ -240,4 +240,4 @@ The ultimate research object includes the experimental process itself: localizat
 - [SI-CARO-029 — Integrated Research Systems](SI-CARO-029-Integrated-Research-Systems.md)
 - [SI-CARO-030 — SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: H01–H12, MVP-A–G, P0–P6 and the factorial configurations are proposed organizational identifiers. No experiments were executed for this chapter. Figure references and forward links follow the planned repository structure; their targets and formal bibliographic metadata require release-time verification. The baseline inventory is illustrative and does not replace a systematic related-work review.*
+*Editorial note: H01–H12, MVP-A–G, P0–P6 and the factorial configurations are proposed organizational identifiers. No experiments were executed for this chapter. The baseline inventory is illustrative and does not replace a systematic related-work review.*

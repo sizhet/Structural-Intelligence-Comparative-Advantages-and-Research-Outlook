@@ -141,7 +141,7 @@ A practical research architecture can begin with a bounded loop rather than a fu
 
 A conceptual state transition can be written as
 
-$$S_{t+1}=\operatorname{Promote}(S_t,\mathcal{C}_t,E_t;B_t,G_t),$$
+$$S_{t+1}=\mathrm{Promote}(S_t,\mathcal{C}_t,E_t;B_t,G_t),$$
 
 where S denotes the versioned intelligence inventory and organization, C the candidate changes, E the evaluation evidence, B the resource budget and G the qualification and governance constraints. Promote is a proposed abstract operation that may retain the current state when no candidate qualifies. This is not a convergence theorem or a claim of monotonic improvement.
 

@@ -161,7 +161,7 @@ The following mapping is thematic rather than a claim that each asset implements
 | NCII                                                                                              | Weak-evidence inheritance and conditional transfer                        |
 | GSTFI                                                                                             | Contextual whole-structure scoring and structural transformation research |
 
-The mapping should be refined through the planned SI-CARO DOI research map. Repository names, formal DOI identifiers and evidence status require release-time verification. No private research asset is assumed to be publicly accessible.
+The mapping should be refined through the SI-CARO DOI research map. Repository names, formal DOI identifiers and evidence status require release-time verification. No private research asset is assumed to be publicly accessible.
 
 ## 11. Potential Comparative Advantages and Related Paradigms
 
@@ -225,4 +225,4 @@ The strategic opportunity is to connect local evaluation, contextual structural 
 - [SI-CARO-028 — Hypotheses, Baselines and MVP Roadmap](SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md)
 - [SI-CARO-030 — SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: Figure paths and companion links follow the planned SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Research asset names and repository URLs are carried forward from the research context and have not been independently audited. The Perspective contract, Minimum Sufficient Control principle, hybrid scoring architecture and experiments are proposed research designs, not validated specifications or reported results.*
+*Editorial note: Figure paths and companion links follow the SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Research asset names and repository URLs are carried forward from the research context and have not been independently audited. The Perspective contract, Minimum Sufficient Control principle, hybrid scoring architecture and experiments are proposed research designs, not validated specifications or reported results.*

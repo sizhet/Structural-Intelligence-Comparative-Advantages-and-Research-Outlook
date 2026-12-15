@@ -227,4 +227,4 @@ The proposed higher-order advantage of SI is the ability to combine existing com
 - [SI-CARO-012 — Organization, Transfer and Inheritance](SI-CARO-012-Organization-Transfer-and-Inheritance.md)
 - [SI-CARO-029 — Integrated Research Systems](SI-CARO-029-Integrated-Research-Systems.md)
 
-*Editorial note: Figure paths and companion links follow the planned SI-CARO v0.1.0 repository structure. Some targets are scheduled for later creation. Repository references and DOI publication status have not been independently audited. The locality taxonomy, inheritance contract, migration stages and experiments are proposed research designs, not validated specifications or reported results.*
+*Editorial note: Figure paths and companion links follow the SI-CARO v0.1.0 repository structure. Some targets are scheduled for later creation. Repository references and DOI publication status have not been independently audited. The locality taxonomy, inheritance contract, migration stages and experiments are proposed research designs, not validated specifications or reported results.*

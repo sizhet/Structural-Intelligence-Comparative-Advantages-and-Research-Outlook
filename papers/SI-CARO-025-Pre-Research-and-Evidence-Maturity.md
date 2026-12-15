@@ -164,7 +164,7 @@ A second stage examines whether the mechanism remains useful across task variati
 
 A third stage integrates qualified components and measures interaction effects, following Chapter 020. Integration should not erase component-level evidence. If the combined system fails, ablation and residual localization should identify whether the failure arises from a component, an interface or the control plane.
 
-The planned market-information system (MI-SESI and related work) and RDI-based AI Geometrics system provide candidate domain laboratories. SI for SI Research provides a complementary organizational laboratory. These are proposed integrated research systems, not claims of completed deployments. Chapter 029 develops their respective roles.
+The market-information system (MI-SESI and related work) and RDI-based AI Geometrics system provide candidate domain laboratories. SI for SI Research provides a complementary organizational laboratory. These are proposed integrated research systems, not claims of completed deployments. Chapter 029 develops their respective roles.
 
 ## 11. Five Testable Hypotheses
 

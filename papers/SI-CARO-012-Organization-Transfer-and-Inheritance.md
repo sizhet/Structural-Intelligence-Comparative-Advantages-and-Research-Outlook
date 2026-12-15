@@ -230,4 +230,4 @@ The systemic opportunity is to transform isolated computational successes into a
 - [SI-CARO-017 — Co-Evolutionary Familiarity Intelligence](SI-CARO-017-Co-Evolutionary-Familiarity-Intelligence.md)
 - [SI-CARO-030 — SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: Figure paths and companion links follow the planned SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Repository references and DOI publication status have not been independently audited. The asset lifecycle, transfer notation, cost measure and experiments are proposed research designs, not validated specifications or reported results.*
+*Editorial note: Figure paths and companion links follow the SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Repository references and DOI publication status have not been independently audited. The asset lifecycle, transfer notation, cost measure and experiments are proposed research designs, not validated specifications or reported results.*

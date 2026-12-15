@@ -243,4 +243,4 @@ Part II has connected Method Learning, multi-Perspective scoring, residual-drive
 - [SI-CARO-024 — Strategic Transitions of Intelligence](SI-CARO-024-Strategic-Transitions-of-Intelligence.md)
 - [SI-CARO-028 — Hypotheses, Baselines and MVP Roadmap](SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md)
 
-*Editorial note: Figure paths and companion links follow the planned SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Repository references and DOI publication status have not been independently audited. The evolutionary levels, control loop, candidate measures and experiments are proposed research designs, not validated specifications or reported results.*
+*Editorial note: Figure paths and companion links follow the SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Repository references and DOI publication status have not been independently audited. The evolutionary levels, control loop, candidate measures and experiments are proposed research designs, not validated specifications or reported results.*

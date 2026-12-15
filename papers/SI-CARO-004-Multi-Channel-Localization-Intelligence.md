@@ -295,7 +295,7 @@ Future research should prioritize the smallest useful combinations of channels, 
 
 Open Relay contributions may include stronger retrieval baselines, alternative differential-tree construction methods, encoding distortion diagnostics, distributed evidence protocols, channel-selection algorithms, reproducible negative results and cross-domain method localization experiments. Contributors should be able to challenge the proposed architecture without accepting the broader SI framework.
 
-SI for SI Research offers a direct application: use UTN, the planned DOI research map and the Authors' Research Compass to locate earlier concepts, methods, high-water marks and unresolved residuals. Track whether the system reduces duplicated research and improves useful inheritance rather than merely increasing the number of retrieved documents.
+SI for SI Research offers a direct application: use UTN, the DOI research map and the Authors' Research Compass to locate earlier concepts, methods, high-water marks and unresolved residuals. Track whether the system reduces duplicated research and improves useful inheritance rather than merely increasing the number of retrieved documents.
 
 ## 14. Conclusion
 
@@ -318,4 +318,4 @@ The long-term research opening is a growing localization ecosystem capable of di
 -   [SI-CARO-020 --- Systemic Mutual Reinforcement](SI-CARO-020-Systemic-Mutual-Reinforcement.md)
 -   [SI-CARO-030 --- SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: Figure paths and companion-file links follow the planned SI-CARO v0.1.0 repository structure. Some targets are scheduled for later creation. Repository links are representative references and have not been independently checked in this drafting step. Formal DOI identifiers and evidence states require release-stage verification. No experimental results are claimed.*
+*Editorial note: Figure paths and companion-file links follow the SI-CARO v0.1.0 repository structure. Some targets are scheduled for later creation. Repository links are representative references and have not been independently checked in this drafting step. Formal DOI identifiers and evidence states require release-stage verification. No experimental results are claimed.*

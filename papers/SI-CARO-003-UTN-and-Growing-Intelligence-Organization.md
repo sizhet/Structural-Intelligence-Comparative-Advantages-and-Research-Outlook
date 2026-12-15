@@ -247,7 +247,7 @@ A proposed initial asset record is illustrated below. This is a candidate schema
 
 A production schema would distinguish asset versions from registry-record versions, attach provenance to individual assertions, and validate relationship targets. The example does not establish globally unique identifiers or an approved ontology.
 
-The registry should connect to the [Authors' Research Compass](../AUTHORS-RESEARCH-COMPASS.md), [Research High-Water Marks](../research/RESEARCH-HIGH-WATER-MARKS.md), and [DOI Research Map](../registry/SI-DOI-RESEARCH-MAP.md). These planned companion assets serve different granularities of research memory and localization. See also [Fig-018 — SI for SI Research and Open Collective Learning](../figures/Fig-018-SI-for-SI-Research-and-Open-Collective-Learning.png).
+The registry should connect to the [Authors' Research Compass](../AUTHORS-RESEARCH-COMPASS.md), [Research High-Water Marks](../research/RESEARCH-HIGH-WATER-MARKS.md), and [DOI Research Map](../registry/SI-DOI-RESEARCH-MAP.md). These companion assets serve different granularities of research memory and localization. See also [Fig-018 — SI for SI Research and Open Collective Learning](../figures/Fig-018-SI-for-SI-Research-and-Open-Collective-Learning.png).
 
 Public participation should include corrections to terminology, alternative classifications, missing references, competing organization methods and negative experimental results. External contributors should be able to propose mappings without accepting every SI hypothesis. Provenance, attribution and review should be maintained. Public availability is an enabling condition for Collective Learning, not proof that collective learning has occurred.
 
@@ -272,4 +272,4 @@ These are proposed research principles. Their practical value must be establishe
 - [SI-CARO-019 — Structural Unification and Specialization](SI-CARO-019-Structural-Unification-and-Specialization.md)
 - [SI-CARO-030 — SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: Figure paths and companion-file links follow the planned SI-CARO v0.1.0 repository structure. Some targets are scheduled for later creation. Repository URLs and formal DOI identifiers require release-stage verification; no unverified DOI number or experimental result is supplied.*
+*Editorial note: Figure paths and companion-file links follow the SI-CARO v0.1.0 repository structure. Some targets are scheduled for later creation. Repository URLs and formal DOI identifiers require release-stage verification; no unverified DOI number or experimental result is supplied.*

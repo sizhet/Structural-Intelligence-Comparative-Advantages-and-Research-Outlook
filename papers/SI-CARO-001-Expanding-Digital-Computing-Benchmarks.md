@@ -179,7 +179,7 @@ The following are representative research connections, not evidence that an inte
 | EFI | Evolutionary freedom and learning of evolutionary mechanisms |
 | GSTFI | Structure transformation, folding and contextual scoring research |
 
-The research assets should be connected through the planned [SI DOI Research Map](../registry/SI-DOI-RESEARCH-MAP.md), including canonical identities, source versions, evidence status and relevant relationships. Unverified DOI numbers are deliberately omitted.
+The research assets should be connected through [SI DOI Research Map](../registry/SI-DOI-RESEARCH-MAP.md), including canonical identities, source versions, evidence status and relevant relationships. Unverified DOI numbers are deliberately omitted.
 
 ## 8. Potential comparative advantages and mutual reinforcement
 
@@ -286,7 +286,7 @@ The long-term comparative advantage of SI, if established, will not be the mere 
 1. Herbert A. Simon, *The Sciences of the Artificial*, third edition, MIT Press, 1996; reissued 2019. [Publisher page](https://mitpress.mit.edu/9780262537537/the-sciences-of-the-artificial/).
 2. National Research Council, *Catalyzing Inquiry at the Interface of Computing and Biology*, Chapter 8, “Biological Inspiration for Computing,” National Academies Press, 2005. [NCBI Bookshelf](https://www.ncbi.nlm.nih.gov/books/NBK25456/).
 
-These references provide historical context, not validation of SI-specific claims. A fuller related-work and baseline review is planned in [BASELINES-AND-RELATED-WORK.md](../research/BASELINES-AND-RELATED-WORK.md).
+These references provide historical context, not validation of SI-specific claims. A fuller related-work and baseline review is in [BASELINES-AND-RELATED-WORK.md](../research/BASELINES-AND-RELATED-WORK.md).
 
 ### Companion chapters and research assets
 
@@ -299,4 +299,4 @@ These references provide historical context, not validation of SI-specific claim
 - [SI-CARO-028 — Hypotheses, Baselines and MVP Roadmap](SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md)
 - [Authors' Research Compass](../AUTHORS-RESEARCH-COMPASS.md)
 
-Relative links follow the planned v0.1.0 repository architecture and become active as companion assets are assembled.
+Relative links follow the v0.1.0 repository architecture and become active as companion assets are assembled.

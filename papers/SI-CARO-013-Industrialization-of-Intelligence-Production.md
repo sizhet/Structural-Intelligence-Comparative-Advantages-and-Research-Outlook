@@ -292,4 +292,4 @@ The long-term research objective is a growing production ecology in which useful
 -   [SI-CARO-018 --- Per-Link Intelligence and Growing Interfaces](SI-CARO-018-Per-Link-Intelligence-and-Growing-Interfaces.md)
 -   [SI-CARO-030 --- SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: Figure paths and companion links follow the planned SI-CARO v0.1.0 repository structure. Some targets are scheduled for later creation. Repository references and DOI publication status have not been independently audited. The production contract, cost measure, hypotheses and experiments are proposed research designs, not validated specifications or reported results.*
+*Editorial note: Figure paths and companion links follow the SI-CARO v0.1.0 repository structure. Some targets are scheduled for later creation. Repository references and DOI publication status have not been independently audited. The production contract, cost measure, hypotheses and experiments are proposed research designs, not validated specifications or reported results.*

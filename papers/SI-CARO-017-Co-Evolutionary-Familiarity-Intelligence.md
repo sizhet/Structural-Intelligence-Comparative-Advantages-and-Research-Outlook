@@ -250,4 +250,4 @@ The strategic objective is not maximum familiarity or permanent coupling. It is 
 - [SI-CARO-028 — Hypotheses, Baselines and MVP Roadmap](SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md)
 - [Fig-013 — Growing Interfaces and Functional Recovery](../figures/Fig-013-Growing-Interfaces-and-Functional-Recovery.png)
 
-**Editorial note:** CEFI, the familiarity dimensions, interface levels, capital contrast and MVP are candidate research constructs. Repository links are thematic references; formal DOI identifiers and publication status require release-time verification. Planned figures and forward chapter links also require final checks. No empirical validation is asserted.
+**Editorial note:** CEFI, the familiarity dimensions, interface levels, capital contrast and MVP are candidate research constructs. Repository links are thematic references; formal DOI identifiers and publication status require release-time verification. No empirical validation is asserted.

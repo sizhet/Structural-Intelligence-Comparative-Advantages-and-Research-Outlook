@@ -258,4 +258,4 @@ A research ecology should learn not only what it knows, but how it discovers, or
 - [Research High-Water Marks](../research/RESEARCH-HIGH-WATER-MARKS.md)
 - [Research Asset Registry](../registry/SI-RESEARCH-ASSETS.json)
 
-*Editorial note: The proposed identifiers, schemas, hypotheses and roadmap are candidate research instruments. Figure and planned companion-file references require release-time verification. Formal DOI identifiers and external bibliographic references should be verified separately. No experimental results or completed research infrastructure are claimed.*
+*Editorial note: The proposed identifiers, schemas, hypotheses and roadmap are candidate research instruments. Formal DOI identifiers and external bibliographic references should be verified separately. No experimental results or completed research infrastructure are claimed.*

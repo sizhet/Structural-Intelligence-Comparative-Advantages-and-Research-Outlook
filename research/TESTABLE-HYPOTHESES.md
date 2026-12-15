@@ -358,7 +358,7 @@ Treat unexplained errors, negative transfer, missing controls, inconsistent scor
 
 ## 9. Open Relay and next steps
 
-Contributions are invited in the form of stronger comparators, formal counterexamples, executable benchmarks, independent replications, cost accounting, negative results and alternative explanations. Priority should be given to inexpensive tests that discriminate mechanisms, rather than demonstrations that merely reproduce their intended behavior. The planned Baselines and Related Work and MVP Validation Roadmap documents will refine comparator selection and implementation order. The existing [machine-readable registry](../registry/SI-RESEARCH-ASSETS.json) remains unchanged; these hypothesis identities are proposed for a later reviewed extension.
+Contributions are invited in the form of stronger comparators, formal counterexamples, executable benchmarks, independent replications, cost accounting, negative results and alternative explanations. Priority should be given to inexpensive tests that discriminate mechanisms, rather than demonstrations that merely reproduce their intended behavior. The Baselines and Related Work and MVP Validation Roadmap documents will refine comparator selection and implementation order. The existing [machine-readable registry](../registry/SI-RESEARCH-ASSETS.json) remains unchanged; these hypothesis identities are proposed for a later reviewed extension.
 
 > Generate freely, test discriminatingly, qualify independently, and learn from every outcome.
 

@@ -249,4 +249,4 @@ The long-term objective is not simply to connect an LLM to a database of methods
 - [SI-CARO-019 — Structural Unification and Specialization](SI-CARO-019-Structural-Unification-and-Specialization.md)
 - [SI-CARO-030 — SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: Figure paths and companion-file links follow the planned SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Repository references have not been independently verified in this drafting step. Language Scaling, implicit method intelligence and reciprocal reinforcement are research perspectives or hypotheses, not established causal explanations. No implementation or comparative result is asserted.*
+*Editorial note: Figure paths and companion-file links follow the  SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Repository references have not been independently verified in this drafting step. Language Scaling, implicit method intelligence and reciprocal reinforcement are research perspectives or hypotheses, not established causal explanations. No implementation or comparative result is asserted.*

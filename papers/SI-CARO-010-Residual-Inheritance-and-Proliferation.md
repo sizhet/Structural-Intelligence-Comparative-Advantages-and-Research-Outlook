@@ -134,7 +134,7 @@ The generation stage should remain sufficiently open to analogies, unusual combi
 
 The separation also creates independent learning opportunities. The system can learn better residual detectors, better inheritance selectors, better implementation adapters, better counterexample generators and better qualification methods. This is a concrete route from object-level correction toward learning the production of intelligence itself.
 
-See [SI-CARO-008](SI-CARO-008-Method-Learning-and-Intelligence-Production.md) and the planned [SI-CARO-016](SI-CARO-016-Decoupling-and-Progressive-Qualification.md).
+See [SI-CARO-008](SI-CARO-008-Method-Learning-and-Intelligence-Production.md) and [SI-CARO-016](SI-CARO-016-Decoupling-and-Progressive-Qualification.md).
 
 ## 8. Controlled Intelligence Proliferation and Method Families
 
@@ -160,7 +160,7 @@ Collective Learning expands the available sources of residuals and inheritance. 
 
 Repeated interaction may also create co-evolutionary familiarity: units learn how their interfaces behave, which residuals are informative to partners and how to coordinate adaptations. This is a candidate intelligence asset in its own right, not a guaranteed consequence of collaboration. Shared errors, private conventions and excessive coupling can undermine transfer to unfamiliar units.
 
-The planned SI-CARO-017 and SI-CARO-018 chapters develop these questions in greater depth. For the present chapter, the key point is that residual-driven learning may occur within units, between units and at the level of the mechanisms that coordinate their collective evolution.
+The SI-CARO-017 and SI-CARO-018 chapters develop these questions in greater depth. For the present chapter, the key point is that residual-driven learning may occur within units, between units and at the level of the mechanisms that coordinate their collective evolution.
 
 ## 10. Representative SI Research Assets
 
@@ -244,4 +244,4 @@ The strategic objective is to learn from discrepancies, inherit useful partial i
 - [SI-CARO-020 — Systemic Mutual Reinforcement](SI-CARO-020-Systemic-Mutual-Reinforcement.md)
 - [SI-CARO-028 — Hypotheses, Baselines and MVP Roadmap](SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md)
 
-*Editorial note: Figure paths and companion links follow the planned SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Repository references have not been independently audited. The integrated residual-inheritance-proliferation loop, candidate measures and experiments are proposed research designs, not validated specifications or reported results.*
+*Editorial note: Figure paths and companion links follow the SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. Repository references have not been independently audited. The integrated residual-inheritance-proliferation loop, candidate measures and experiments are proposed research designs, not validated specifications or reported results.*

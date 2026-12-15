@@ -245,4 +245,4 @@ The strategic objective is not to make every link intelligent or every interface
 - [SI-CARO-021 — Complementarity and Co-Evolutionary Capital](SI-CARO-021-Complementarity-and-Co-Evolutionary-Capital.md)
 - [SI-CARO-028 — Hypotheses, Baselines and MVP Roadmap](SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md)
 
-**Editorial note:** The link record, interface levels, capability dimensions, recovery process and MVP are proposed research constructs. Repository links are thematic references; formal DOI identifiers and publication status require release-time verification. Planned figures and forward chapter links require final checks. No empirical validation is asserted.
+**Editorial note:** The link record, interface levels, capability dimensions, recovery process and MVP are proposed research constructs. Repository links are thematic references; formal DOI identifiers and publication status require release-time verification. No empirical validation is asserted.

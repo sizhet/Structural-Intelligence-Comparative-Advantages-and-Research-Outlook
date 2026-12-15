@@ -289,4 +289,4 @@ The next research step is to investigate a general Method Learning skeleton that
 - [SI-CARO-016 — Decoupling and Progressive Qualification](SI-CARO-016-Decoupling-and-Progressive-Qualification.md)
 - [SI-CARO-030 — SI for SI Research](SI-CARO-030-SI-for-SI-Research.md)
 
-*Editorial note: Figure paths and companion-file links follow the planned SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. The canonical Three-Cat Reasoning definition and formal DOI metadata require source verification. Primitive contracts, learning levels and comparative experiments are proposed research designs, not validated specifications or reported results.*
+*Editorial note: Figure paths and companion-file links follow the SI-CARO v0.1.0 repository structure; some targets are scheduled for later creation. The canonical Three-Cat Reasoning definition and formal DOI metadata require source verification. Primitive contracts, learning levels and comparative experiments are proposed research designs, not validated specifications or reported results.*

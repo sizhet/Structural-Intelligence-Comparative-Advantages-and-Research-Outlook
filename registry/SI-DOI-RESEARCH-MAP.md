@@ -364,9 +364,9 @@ Contributions may add verified bibliographic records, correct aliases, propose n
 
 - [Core Concepts Registry](SI-CORE-CONCEPTS-REGISTRY.md)
 - [Structures and Algorithms Registry](SI-STRUCTURES-AND-ALGORITHMS-REGISTRY.md)
-- [Mutual Reinforcement Matrix](SI-MUTUAL-REINFORCEMENT-MATRIX.md) — planned companion
-- [Terminology and Aliases](SI-TERMINOLOGY-AND-ALIASES.md) — planned companion
-- [Machine-readable research assets](SI-RESEARCH-ASSETS.json) — planned companion
+- [Mutual Reinforcement Matrix](SI-MUTUAL-REINFORCEMENT-MATRIX.md)
+- [Terminology and Aliases](SI-TERMINOLOGY-AND-ALIASES.md)
+- [Machine-readable research assets](SI-RESEARCH-ASSETS.json)
 - [025](../papers/SI-CARO-025-Pre-Research-and-Evidence-Maturity.md), [028](../papers/SI-CARO-028-Hypotheses-Baselines-and-MVP-Roadmap.md), [029](../papers/SI-CARO-029-Integrated-Research-Systems.md), [030](../papers/SI-CARO-030-SI-for-SI-Research.md) — evidence, validation, integrated systems and recursive research.
 
 > Locate the source, recover the mechanism, qualify the inheritance, and preserve the residual.

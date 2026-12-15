@@ -15,7 +15,7 @@ The central architectural hypothesis is a reinforcement loop: organization enabl
 
 Four higher-order opportunities follow: organizability, transferability and inheritability; industrialization of intelligence production; open collective intelligence ecology; and in-situ computation with asset inheritance. Two complementary principles guide the architecture: structural unification with mechanism specialization, and decoupled responsibilities with co-evolving intelligence. Neither implies uniform mechanisms or shared authority. Progressive qualification provides the path from weak-evidence seeds to reusable methods without requiring mature intelligence at birth.
 
-This edition integrates the thirty chapter research program through thematic selections, cross-chapter interpretation, an integrated engineering case and a validation agenda. The linked chapter papers retain the detailed arguments, alternative formulations and source maps. Figures are planned repository assets; their absence in a draft checkout does not imply that an experiment has been performed. Evidence status is claim-specific; the examples are small engineering demonstrations, not comparative validation of the whole program.
+This edition integrates the thirty chapter research program through thematic selections, cross-chapter interpretation, an integrated engineering case and a validation agenda. The linked chapter papers retain the detailed arguments, alternative formulations and source maps. Evidence status is claim-specific; the examples are small engineering demonstrations, not comparative validation of the whole program.
 
 ## Reading map
 

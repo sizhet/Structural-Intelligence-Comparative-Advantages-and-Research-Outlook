@@ -500,10 +500,10 @@ This example is a proposed interchange record, not an API specification. The fut
 ## 7. Companion registry navigation
 
 - [Core concepts](SI-CORE-CONCEPTS-REGISTRY.md): conceptual identity and boundaries.
-- [DOI research map](SI-DOI-RESEARCH-MAP.md): planned source-level localization.
-- [Mutual reinforcement matrix](SI-MUTUAL-REINFORCEMENT-MATRIX.md): planned directional interaction hypotheses.
-- [Terminology and aliases](SI-TERMINOLOGY-AND-ALIASES.md): planned semantic alignment.
-- [Machine-readable research assets](SI-RESEARCH-ASSETS.json): planned structured interchange.
+- [DOI research map](SI-DOI-RESEARCH-MAP.md): source-level localization.
+- [Mutual reinforcement matrix](SI-MUTUAL-REINFORCEMENT-MATRIX.md): directional interaction hypotheses.
+- [Terminology and aliases](SI-TERMINOLOGY-AND-ALIASES.md): semantic alignment.
+- [Machine-readable research assets](SI-RESEARCH-ASSETS.json): structured interchange.
 
 The companion links other than the core concepts registry are prospective in this edition. Source repository definitions take precedence over these working summaries. No executable code, benchmark results or verified implementation inventory is supplied by this document.
 

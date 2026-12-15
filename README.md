@@ -253,7 +253,7 @@ SI-CARO/
 ├── research/        # 8 research and validation assets
 ├── examples/        # 6 engineering examples
 ├── discussions/     # 6 intellectual-lineage archives
-├── figures/         # 18 planned named figure assets
+├── figures/         # 18 figure assets
 ├── implementation/  # Implementation roadmap
 └── relay/           # Open research continuation
 ```

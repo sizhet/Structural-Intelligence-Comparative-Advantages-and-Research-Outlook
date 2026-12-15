@@ -173,4 +173,4 @@ The guiding research aspiration is **Structural Simplicity and Intelligence Rich
 - [Claims and evidence](../research/CLAIMS-AND-EVIDENCE.md)
 - [Terminology and aliases](../registry/SI-TERMINOLOGY-AND-ALIASES.md)
 
-Planned figure: `Fig-014-Transformer-as-a-Generalized-Intelligence-Link.png` (not required to read this archive).
+Figure: `Fig-014-Transformer-as-a-Generalized-Intelligence-Link.png`.

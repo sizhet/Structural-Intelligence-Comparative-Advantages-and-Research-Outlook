@@ -53,7 +53,7 @@ No post-v0.1.0 changes are recorded yet. The release preparation tasks listed be
 | Bottom-up examples | 6 | [Contents](CONTENTS.md) |
 | Discussion lineage | 6 | [Contents](CONTENTS.md) |
 | Research editions | 4 | [Start here](START-HERE.md) |
-| Core figures | 18 planned canonical paths | [Figure index](FIGURE-INDEX.md) |
+| Core figures | 18 canonical paths | [Figure index](FIGURE-INDEX.md) |
 
 The six registries organize 61 core concepts, 59 structural and algorithmic assets, 26 research sources, 38 candidate or defined relations, and terminology aliases. Stable identifiers are retained across the human-readable and machine-readable representations. These inventory counts do not establish empirical validity.
 

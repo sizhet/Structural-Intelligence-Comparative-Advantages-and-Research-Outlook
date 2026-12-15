@@ -474,7 +474,7 @@ A registry review should check identity collisions, source fidelity, orphaned re
 
 ## 8. Registry ecosystem and open Relay
 
-Companion files planned for this registry layer:
+Companion files for this registry layer:
 
 - `SI-STRUCTURES-AND-ALGORITHMS-REGISTRY.md`: realizations, methods, units and contracts.
 - `SI-DOI-RESEARCH-MAP.md`: source research assets and cross-repository localization.
@@ -482,6 +482,6 @@ Companion files planned for this registry layer:
 - `SI-TERMINOLOGY-AND-ALIASES.md`: canonical names, contextual aliases and unresolved naming questions.
 - `SI-RESEARCH-ASSETS.json`: machine-readable asset records and cross-layer references.
 
-These filenames are planned companions, not assertions of existing files. The registry should remain a small, extensible organizational projection rather than a mandatory exhaustive classification of SI. Contributions may propose a new concept, correct a boundary, distinguish previously conflated concepts, supply source evidence, or reject an unnecessary abstraction. Review should preserve independent criticism and provenance.
+The registry should remain a small, extensible organizational projection rather than a mandatory exhaustive classification of SI. Contributions may propose a new concept, correct a boundary, distinguish previously conflated concepts, supply source evidence, or reject an unnecessary abstraction. Review should preserve independent criticism and provenance.
 
 **Research principle:** Register intelligence so that it can be located, compared, inherited and revised; qualify its claims independently of its registration.

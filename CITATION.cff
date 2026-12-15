@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use or build upon this research, please cite this repository and the specific research assets or release version used."
+title: "Structural Intelligence: Comparative Advantages and Research Outlook"
+type: dataset
+authors:
+  - family-names: Tan
+    given-names: Sizhe
+version: 0.1.0
+repository-code: "https://github.com/sizhet/Structural-Intelligence-Comparative-Advantages-and-Research-Outlook"
+abstract: >-
+  SI-CARO presents a research synthesis of Structural Intelligence (SI),
+  from structural computing to growing, collective, and evolutionary
+  intelligence. It organizes the research around three complementary axes:
+  CCC-centered structural computation, Universal Type and Name (UTN)-centered
+  intelligence organization, and method-learning-centered growing intelligence.
+  The synthesis examines metric-space computation, differential trees,
+  multi-channel localization, distributed intelligence, Two-Ways CCC,
+  LLM-SI co-development, Flow Intelligence Units, progressive qualification,
+  residual-driven learning, conditional inheritance, controlled proliferation,
+  growing interfaces, co-evolutionary familiarity, and structural unification
+  with mechanism specialization. It proposes comparative research directions,
+  testable hypotheses, evidence-maturity criteria, and an MVP validation roadmap.
+  Three integrated research systems are considered: Market Informetrics,
+  RDI-based AI Geometrics, and SI for SI Research. The repository is an open
+  research synthesis and a framework for further investigation; proposed
+  comparative advantages are not presented as established empirical results.
+keywords:
+  - Structural Intelligence
+  - CCC
+  - Universal Type and Name
+  - Metric Space
+  - Differential Trees
+  - Multi-Channel Localization
+  - Method Learning
+  - Flow Intelligence Units
+  - Progressive Qualification
+  - Residual Intelligence
+  - Conditional Inheritance
+  - Growing Interfaces
+  - Collective Learning
+  - Co-Evolutionary Familiarity
+  - Evolutionary Intelligence
+  - LLM-SI Co-Development
+  - Language Scaling
+  - Comparative Validation
+  - SI for SI Research
+  - Open Research Relay

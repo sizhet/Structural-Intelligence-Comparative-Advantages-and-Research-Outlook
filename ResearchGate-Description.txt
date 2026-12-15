@@ -1,0 +1,25 @@
+Structural Intelligence: Comparative Advantages and Research Outlook (SI-CARO)
+
+From Structural Computing to Growing, Collective, and Evolutionary Intelligence
+
+Version 0.1.0
+
+SI-CARO presents a strategic synthesis of Structural Intelligence (SI), examining its potential comparative advantages, mutually reinforcing mechanisms, and future research directions. It broadens the benchmarks of digital computing beyond the execution of predefined tasks to include the organization, generation, qualification, inheritance, and evolution of intelligence itself.
+
+The research is organized around three complementary axes: CCC-centered structural computation, UTN-centered intelligence organization, and method-learning-centered growing intelligence. These axes connect metric-space representations, differential trees, multi-channel localization, Two-Ways CCC, distributed intelligence, multi-perspective control, contextual whole-structure scoring, and LLM–SI co-development.
+
+A central proposition is that intelligence production can benefit from decoupling method generation, implementation, and qualification while allowing these responsibilities to co-evolve. Progressive qualification, Flow Intelligence Units (FIUs), residual-driven learning, conditional inheritance, and controlled proliferation provide candidate mechanisms for transforming isolated intelligence assets into growing method families. Co-evolutionary familiarity, Per-Link Intelligence, and growing interfaces extend the research focus from individual intelligence units to the intelligence accumulated between them.
+
+SI-CARO investigates four higher-order comparative advantages: the organizability, transferability, and inheritability of intelligence; the industrialization of intelligence production; open collective intelligence evolution; and in-situ computation with inheritance of existing assets. These are research propositions rather than established performance advantages. The synthesis also identifies five strategic transitions, from computing problems to computing intelligence, from parameter learning to growing method learning, from static to growing structures, from intelligence consumption to intelligence production, and from evolution to the evolution of learning and evolutionary mechanisms themselves.
+
+The research program comprises 30 core papers, six registries, eight research-guidance documents, six illustrative examples, six discussion records, four reading editions, and a planned collection of 18 conceptual figures. It includes 28 candidate claims, 17 testable hypotheses, 28 open residuals, and a staged MVP validation roadmap. Evidence maturity is distinguished from implementation progress and operational authorization. Comparative experiments, independent qualification, strong external baselines, and reproducible negative results are essential to assessing the proposed advantages.
+
+Three integrated research systems provide prospective engineering contexts: Market Informetrics (MI-SESI), RDI-based AI Geometrics, and SI for SI Research. The third applies SI mechanisms to research itself, including cross-repository localization, research high-water-mark recovery, conditional inheritance, and research method learning.
+
+SI-CARO is an open research synthesis and a program for further investigation, not a claim of a fully implemented or empirically validated intelligence architecture. Researchers are invited to contribute independent implementations, alternative mechanisms, counterexamples, comparative experiments, and cross-domain extensions.
+
+Build independently, qualify locally, inherit conditionally, and co-evolve openly.
+
+Keywords: Structural Intelligence; CCC; Universal Type and Name (UTN); Method Learning; Metric Space; Differential Trees; Flow Intelligence Units; Progressive Qualification; Residual Intelligence; Conditional Inheritance; Co-Evolutionary Familiarity; Growing Interfaces; Collective Learning; Evolutionary Intelligence; LLM–SI Co-Development; Language Scaling; SI for SI Research.
+
+Repository: https://github.com/sizhet/Structural-Intelligence-Comparative-Advantages-and-Research-Outlook

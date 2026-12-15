@@ -268,6 +268,15 @@ Working citation (pending verification of final release metadata):
 
 Use the author information, persistent identifier and license supplied in the final `CITATION.cff`, `zenodo.json` and `LICENSE` files. No DOI is asserted here before registration is confirmed. For inherited research assets, cite their original repositories and versions as appropriate.
 
+---
+
+## DBM-SI Series Navigation
+
+See:\
+[./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md](./research/DBM-SI-Series-of-gitHub-Repositories/DBM-SI-Series-of-gitHub-Repositories.md)
+
+---
+
 ## Closing perspective
 
 Structural Intelligence is not merely about structuring intelligence. It is about enabling intelligence to organize, generate, learn, inherit and evolve intelligence itself.

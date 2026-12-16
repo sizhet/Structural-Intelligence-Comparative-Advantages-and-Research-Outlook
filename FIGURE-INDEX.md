@@ -242,3 +242,4 @@ These levels apply to individual claims and versions, not entire diagrams or rep
 ## 7. Maintenance and open Relay
 
 Treat figures as reusable research communication assets. A corrected figure should retain its identifier when its research subject remains unchanged. A substantially different subject requires a new identifier and explicit cross-reference. Invite critical Relay on semantic errors, missing mechanisms and misleading evidence representations. The index is an editorial specification, not a completed image audit.
+

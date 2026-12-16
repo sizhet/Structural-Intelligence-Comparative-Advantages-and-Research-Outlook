@@ -262,6 +262,4 @@ Use the following chapter anchors to navigate across the five parts without trea
 
 ## 11. Inventory and release checks
 
-The inventory has 95 canonical files: 60 research assets (30 papers, 6 registry files, 8 research files, 6 examples, 6 discussions and 4 editions), 18 figures, 15 root navigation and release files (including this index), and 2 implementation/relay entry points. The Zenodo rename is a replacement, not an additional asset. Future code and relay contributions are not included in this count.
-
-Before release, verify canonical paths, case-sensitive filenames, figure references, metadata consistency, and evidence status. A published DOI establishes archival identity, not scientific validation. Negative and inconclusive results remain legitimate research assets.
+The inventory has 95 canonical files: 60 research assets (30 papers, 6 registry files, 8 research files, 6 examples, 6 discussions and 4 editions), 18 figures, 15 root navigation and release files (including this index), and 2 implementation/relay entry points. 

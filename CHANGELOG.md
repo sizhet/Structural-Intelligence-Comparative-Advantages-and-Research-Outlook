@@ -9,9 +9,11 @@ This changelog records changes in research understanding, structural mechanisms,
 
 No post-v0.1.0 changes are recorded yet. The release preparation tasks listed below remain open until the corresponding checks have been completed.
 
-## [0.1.0] — Initial research edition (prepared 2026-12-14)
+## [0.1.0] — Initial research edition 
 
-**Status:** Initial research synthesis and open research program; publication date and DOI to be recorded after release. This entry describes the intended release scope, not confirmation that the GitHub release or DOI deposit has occurred.
+**Status:** Release Ready.
+**Release Date:** 2026-12-16
+**DOI:** to be added after release.
 
 ### Added — Research synthesis
 

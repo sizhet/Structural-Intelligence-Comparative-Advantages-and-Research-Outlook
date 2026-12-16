@@ -262,11 +262,11 @@ The release package is intended to include navigation, terminology, figure index
 
 ## 14. Citation and licensing
 
-Working citation (pending verification of final release metadata):
+Working citation:
 
 > Structural Intelligence: Comparative Advantages and Research Outlook (SI-CARO). Version 0.1.0 (2026).
 
-Use the author information, persistent identifier and license supplied in the final `CITATION.cff`, `zenodo.json` and `LICENSE` files. No DOI is asserted here before registration is confirmed. For inherited research assets, cite their original repositories and versions as appropriate.
+Use the author information, persistent identifier and license supplied in the final `CITATION.cff`, `.zenodo.json` and `LICENSE` files. No DOI is asserted here before registration is confirmed. For inherited research assets, cite their original repositories and versions as appropriate.
 
 ---
 

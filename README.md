@@ -268,6 +268,8 @@ Working citation:
 
 Use the author information, persistent identifier and license supplied in the final `CITATION.cff`, `.zenodo.json` and `LICENSE` files. No DOI is asserted here before registration is confirmed. For inherited research assets, cite their original repositories and versions as appropriate.
 
+DOI: 10.5281/zenodo.25307331
+
 ---
 
 ## DBM-SI Series Navigation

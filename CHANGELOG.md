@@ -13,7 +13,7 @@ No post-v0.1.0 changes are recorded yet. The release preparation tasks listed be
 
 **Status:** Release Ready.
 **Release Date:** 2026-12-16
-**DOI:** to be added after release.
+**DOI:** 10.5281/zenodo.25307331
 
 ### Added — Research synthesis
 

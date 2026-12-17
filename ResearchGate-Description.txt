@@ -23,3 +23,5 @@ Build independently, qualify locally, inherit conditionally, and co-evolve openl
 Keywords: Structural Intelligence; CCC; Universal Type and Name (UTN); Method Learning; Metric Space; Differential Trees; Flow Intelligence Units; Progressive Qualification; Residual Intelligence; Conditional Inheritance; Co-Evolutionary Familiarity; Growing Interfaces; Collective Learning; Evolutionary Intelligence; LLM–SI Co-Development; Language Scaling; SI for SI Research.
 
 Repository: https://github.com/sizhet/Structural-Intelligence-Comparative-Advantages-and-Research-Outlook
+
+DOI: 10.5281/zenodo.25307331
